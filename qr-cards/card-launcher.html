@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minimal Terminal — Launcher QR Business Card — Pritam Kumar Parida</title>
+<meta name="description" content="Print-ready 3.5 by 2 inch QR business card for Minimal Terminal — Launcher.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+:root{--page:#f3f4f1;--ink:#20252c;--muted:#53606c;--line:#cbd1d2;--focus:#1d4ed8;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;padding:28px 16px;min-height:100svh;background:var(--page);color:var(--ink);font:400 15px/1.65 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}h1,h2,p{margin:0}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}a{color:inherit;text-underline-offset:4px}button:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:5px}button:disabled{cursor:not-allowed;opacity:.55}.screen-shell{width:min(100%,560px);margin:auto}.page-heading{padding-bottom:20px;border-bottom:1px solid var(--line)}.eyebrow{font:500 .64rem/1.6 Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}.page-heading .page-title{font:500 1.2rem/1.35 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:-.035em;margin-top:10px}.instructions{font-size:.78rem;line-height:1.8;color:var(--muted);margin-top:14px}.card-viewport{position:relative;width:min(100%,3.5in);height:2in;margin:32px auto;max-width:100%}.card{--card-bg:#fff;--card-ink:#171717;--card-muted:#484848;--card-accent:#171717;--card-border:#c8c8c8;--card-sans:"Inter",Arial,sans-serif;--card-display:var(--card-sans);--card-mono:"JetBrains Mono",Consolas,monospace;position:absolute;top:0;left:0;width:3.5in;height:2in;border:1px solid var(--card-border);padding:16px;display:grid;grid-template-columns:minmax(0,1fr) 152px;gap:12px;align-items:center;background:var(--card-bg);color:var(--card-ink);box-shadow:0 12px 32px #11131516;isolation:isolate;transform-origin:top left;overflow:hidden;font-family:var(--card-sans);font-variant-numeric:tabular-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}.identity{position:relative;z-index:1;min-width:0;align-self:center}.name{font-family:var(--card-display);font-size:20px;font-weight:600;line-height:1.05;letter-spacing:-.055em;color:var(--card-ink);overflow-wrap:normal}.role{font-family:var(--card-sans);font-size:9.5px;line-height:1.4;color:var(--card-muted);margin-top:10px}.scan{font-family:var(--card-mono);font-size:8px;line-height:1.55;color:var(--card-accent);margin-top:15px;letter-spacing:-.015em;max-width:132px}.scan:before{content:"";display:block;width:23px;height:1px;background:var(--card-accent);margin-bottom:7px}.qr-frame{position:relative;z-index:1;display:block;width:152px;height:152px;padding:12px;background:#fff;color:#000;text-decoration:none;flex:none}.qr-code{width:128px;height:128px;line-height:0}.qr-code canvas,.qr-code img{display:block;width:128px;height:128px;max-width:none;image-rendering:pixelated}.decoration{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;color:var(--card-accent)}.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}.toolbar button,.open-card{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 16px;gap:12px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:4px;text-decoration:none;font-size:.76rem;font-weight:500;line-height:1.5;transition:border-color .18s,transform .18s,box-shadow .18s}.toolbar button:hover,.open-card:hover{border-color:var(--ink);transform:translateY(-2px);box-shadow:0 3px 0 #20252c12}.toolbar button:active,.open-card:active{transform:translateY(1px);box-shadow:none}.toolbar button.primary{background:var(--ink);color:#fff;border-color:var(--ink)}.back-link{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:20px;font-size:.74rem;color:var(--muted)}.status{font-size:.8rem;padding:16px;border:1px solid #a13c2a;color:#7b281c;background:#fff4ef;margin-top:20px}.qr-unavailable .qr-code:after{content:"QR unavailable";display:grid;place-items:center;width:128px;height:128px;font:12px/1.5 Arial,sans-serif;color:#000;text-align:center}.card[data-theme="launcher"] .decoration{opacity:.5}.card[data-theme="launcher"] .name{font-size:19px}.card[data-theme="swiss"]{--card-bg:#fbf9f5;--card-ink:#111315;--card-muted:#434b53;--card-accent:#1d4ed8;--card-border:#111315;--card-sans:"Space Grotesk",Arial,sans-serif}.card[data-theme="swiss"]:after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--card-accent);pointer-events:none}.card[data-theme="swiss"] .name{font-size:21px;font-weight:600;letter-spacing:-.06em}.card[data-theme="swiss"] .decoration{opacity:.12}.card[data-theme="academic"]{--card-bg:#fff;--card-ink:#17324d;--card-muted:#475769;--card-accent:#245b43;--card-border:#b7c5c8;--card-sans:"Inter",Arial,sans-serif;--card-display:"Newsreader",Georgia,serif;--card-mono:"Inter",Arial,sans-serif}.card[data-theme="academic"] .name{font-size:25px;font-weight:400;letter-spacing:-.045em;line-height:1.02}.card[data-theme="academic"] .scan{font-size:8.3px;letter-spacing:.005em}.card[data-theme="academic"] .decoration{opacity:.8}.card[data-theme="editorial"]{--card-bg:#f6f5ef;--card-ink:#17191d;--card-muted:#555d5a;--card-accent:#2855ff;--card-border:#c3c8bf;--card-sans:"Inter",Arial,sans-serif;--card-display:"Instrument Serif",Georgia,serif;--card-mono:"Inter",Arial,sans-serif}.card[data-theme="editorial"] .name{font-size:26px;font-weight:400;line-height:1.01;letter-spacing:-.035em}.card[data-theme="editorial"] .role{font-size:9.3px}.card[data-theme="editorial"] .scan{font-size:8.4px;letter-spacing:0}.card[data-theme="editorial"] .decoration{opacity:.8}.card[data-theme="terminal"]{--card-bg:#fff;--card-ink:#171717;--card-muted:#494949;--card-accent:#171717;--card-border:#bdbdbd}.card[data-theme="terminal"][data-tone="dark"]{--card-bg:#151515;--card-ink:#f3f3f3;--card-muted:#c1c1c1;--card-accent:#ededed;--card-border:#3d3d3d}.card[data-theme="terminal"] .name{font-size:19px}.card[data-theme="terminal"] .decoration{opacity:.4}
+.preview-shell{width:min(100%,1160px);margin:auto}.preview-heading{padding:6px 0 24px;border-bottom:1px solid var(--line)}.preview-heading h1{font-size:clamp(2rem,5vw,3.5rem);font-weight:500;line-height:1.1;letter-spacing:-.05em;margin-top:18px}.preview-heading .instructions{max-width:640px}.preview-grid{display:grid;grid-template-columns:1fr;gap:32px;justify-items:center;margin:32px 0}.preview-item{width:min(100%,3.5in);min-width:0}.preview-item .card-viewport{margin:14px 0 20px}.preview-label{display:flex;justify-content:space-between;gap:16px;font:500 .64rem/1.6 Consolas,monospace;letter-spacing:.02em;color:var(--muted);min-height:24px}.preview-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.preview-actions .open-card{font-size:.72rem;padding:10px 14px;min-height:44px}.preview-footer{padding:22px 0;border-top:1px solid var(--line);font-size:.73rem;color:var(--muted)}[hidden]{display:none!important}
+@media(min-width:480px){body{padding:40px 24px}.card-viewport{margin-block:40px}.page-heading .page-title{font-size:1.4rem}}
+@media(min-width:768px){body{padding:48px 32px}.preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}}
+@media(min-width:1150px){.preview-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@page{size:3.5in 2in;margin:0}
+@media print{
+html,body{width:3.5in;min-height:0;background:none;margin:0;padding:0}
+body{display:block}.screen-shell,.preview-shell,.preview-grid,.preview-item{width:3.5in;max-width:none;margin:0;padding:0;display:block}
+.card-viewport,.preview-item .card-viewport{width:3.5in;height:2in!important;max-width:none;margin:0;padding:0;break-inside:avoid;page-break-inside:avoid}
+.card{position:relative;top:auto;left:auto;transform:none!important;box-shadow:none;border:1px solid #ccc;width:3.5in;height:2in;margin:0}
+.no-print{display:none!important}.preview-item{break-after:page;page-break-after:always}.preview-item:last-child{break-after:auto;page-break-after:auto}
+}
+</style>
+</head>
+<body>
+<main class="screen-shell"><header class="page-heading no-print"><p class="eyebrow">QR business card / 3.5 × 2 inches</p><p class="page-title">Minimal Terminal — Launcher</p><p class="instructions">Print at actual size (100%) with browser headers and footers turned off. The QR code opens this portfolio directly.</p></header><div class="card-viewport"><article class="card" data-theme="launcher" data-tone="light" aria-label="Pritam Kumar Parida — Minimal Terminal — Launcher business card"><svg class="decoration" viewBox="0 0 336 192" preserveAspectRatio="none" aria-hidden="true"><path d="M16 28V16h12M308 16h12v12M16 164v12h12M308 176h12v-12" fill="none" stroke="currentColor" stroke-width=".65"/><path d="M18 141h44" stroke="currentColor" stroke-width=".5" opacity=".25"/></svg><div class="identity"><h1 class="name">Pritam Kumar Parida</h1><p class="role">Agricultural Engineering Undergraduate</p><p class="scan">Scan to view portfolio</p></div><a class="qr-frame" href="https://arcblade-02.github.io/My-Portfolio/" target="_blank" rel="noopener noreferrer" aria-label="Open Minimal Terminal — Launcher portfolio"><div id="qrcode" class="qr-code" aria-hidden="true"></div></a></article></div><div class="toolbar no-print"><button class="primary" type="button" data-print>Print / Save as PDF</button></div><div id="qr-status" class="status no-print" role="alert" hidden></div><a class="back-link no-print" href="index.html">View all five cards</a></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>(() => {
+'use strict';
+const cards = [{"id":"qrcode","url":"https://arcblade-02.github.io/My-Portfolio/"}];
+const status = document.getElementById('qr-status');
+function fitCards() {
+  document.querySelectorAll('.card-viewport').forEach(viewport => {
+    const card = viewport.querySelector('.card');
+    const scale = Math.min(1, viewport.clientWidth / card.offsetWidth);
+    card.style.transform = 'scale(' + scale + ')';
+    viewport.style.height = (card.offsetHeight * scale) + 'px';
+  });
+}
+fitCards();
+window.addEventListener('resize', fitCards);
+if ('ResizeObserver' in window) {
+  const observer = new ResizeObserver(fitCards);
+  document.querySelectorAll('.card-viewport').forEach(viewport => observer.observe(viewport));
+}
+let ready = false;
+try {
+  if (typeof QRCode !== 'function') throw new Error('QR library unavailable');
+  cards.forEach(card => {
+    const element = document.getElementById(card.id);
+    new QRCode(element, { text: card.url, width: 128, height: 128, colorDark: "#000000", colorLight: "#ffffff", correctLevel: QRCode.CorrectLevel.H });
+    element.removeAttribute('title');
+    const image = element.querySelector('img');
+    if (image) image.alt = '';
+  });
+  ready = true;
+} catch (_) {
+  document.body.classList.add('qr-unavailable');
+  status.hidden = false;
+  status.textContent = 'The QR library could not load. Connect to the internet and reload this page before printing.';
+}
+document.querySelectorAll('[data-print]').forEach(button => {
+  button.disabled = !ready;
+  button.addEventListener('click', () => { if (ready) window.print(); });
+});
+document.querySelectorAll('[data-toggle-tone]').forEach(button => {
+  button.addEventListener('click', () => {
+    const card = button.closest('.preview-item, .screen-shell').querySelector('[data-theme="terminal"]');
+    const dark = card.dataset.tone !== 'dark';
+    card.dataset.tone = dark ? 'dark' : 'light';
+    button.setAttribute('aria-pressed', String(dark));
+    button.textContent = dark ? 'Use light card' : 'Use dark card';
+  });
+});
+})();</script>
+</body>
+</html>
