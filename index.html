@@ -12,6 +12,9 @@
 @media(min-width:768px){.shell{width:calc(100% - 64px)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-bottom:56px}header{padding:64px 0 38px}.card{padding:32px;gap:20px}.summary{font-size:.9rem}h2{font-size:1.9rem}.academic h2,.editorial h2{font-size:2.2rem}.terminal h2{font-size:1.8rem}}
 @media(min-width:1100px){.shell{width:min(1120px,calc(100% - 100px))}header{padding-top:78px}.card{padding:36px}.grid{gap:28px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+.resume-actions{margin-top:20px}.resume-actions .open{--card-accent:var(--ink)}
+@media print{.resume-actions{display:none!important}}
 </style>
 </head>
 <body>
@@ -54,7 +57,7 @@
 <a class="open" href="minimal-terminal/" aria-label="Open Minimal Terminal style">Open style <span aria-hidden="true">→</span></a>
 </article>
 </main>
-<footer>Four approved styles. Rejected variants archived locally and not published.</footer>
+<footer><p>Four approved styles. Rejected variants archived locally and not published.</p><div class="resume-actions"><a class="open resume-button" href="https://drive.google.com/file/d/1OZvmMcNeZiim189uGCzf0ZVIStf6YHif/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Access My Resume — opens in a new tab">Access My Resume</a></div></footer>
 </div>
 <script id="contact-actions">
 (() => {
